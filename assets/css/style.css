@@ -1,0 +1,365 @@
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body {
+    font-family: Montserrat, sans-serif;
+    font-weight: 500;
+}
+
+/* Web Font Icons */
+@font-face {
+    font-family: 'graphin8';
+    src: url('../fonts/graphin8.eot?nnmmkv');
+    src: url('../fonts/graphin8.eot?nnmmkv#iefix') format('embedded-opentype'),
+        url('../fonts/graphin8.ttf?nnmmkv') format('truetype'),
+        url('../fonts/graphin8.woff?nnmmkv') format('woff'),
+        url('../fonts/graphin8.svg?nnmmkv#graphin8') format('svg');
+    font-weight: normal;
+    font-style: normal;
+    font-display: swap;
+}
+
+[class^="icon-"],
+[class*=" icon-"] {
+    /* use !important to prevent issues with browser extensions that change fonts */
+    font-family: 'graphin8' !important;
+    speak: never;
+    font-style: normal;
+    font-weight: normal;
+    font-variant: normal;
+    text-transform: none;
+    line-height: 1;
+
+    /* Better Font Rendering =========== */
+    -webkit-font-smoothing: antialiased;
+    -moz-osx-font-smoothing: grayscale;
+}
+
+.icon-bigData:before {
+    content: "\e900";
+}
+
+.icon-ecommerce:before {
+    content: "\e901";
+}
+
+.icon-internetOfThings:before {
+    content: "\e902";
+}
+
+.icon-migration:before {
+    content: "\e903";
+}
+
+.icon-mobileApplication:before {
+    content: "\e904";
+}
+
+.icon-structure:before {
+    content: "\e905";
+}
+
+.icon-uiUxDesign:before {
+    content: "\e906";
+}
+
+.icon-webDevelopment:before {
+    content: "\e907";
+}
+
+/* Web Font Icons ends */
+
+section.tech_cards_section {
+    background: url(../images/sliding-bg.webp) center center / cover no-repeat;
+    overflow: hidden;
+    z-index: 1;
+    min-height: 400px;
+    width: 100%;
+    padding: 134.5px 0;
+    position: relative;
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+
+    /* Animation */
+    -webkit-animation: backgroundAnimate 30s linear infinite;
+    -moz-animation: backgroundAnimate 30s linear infinite;
+    -o-animation: backgroundAnimate 30s linear infinite;
+    animation: backgroundAnimate 30s linear infinite;
+}
+
+@-webkit-keyframes backgroundAnimate {
+    0% {
+        background-position: 0 0;
+    }
+
+    100% {
+        background-position: 100% 0;
+    }
+}
+
+@-moz-keyframes backgroundAnimate {
+    0% {
+        background-position: 0 0;
+    }
+
+    100% {
+        background-position: 100% 0;
+    }
+}
+
+@keyframes backgroundAnimate {
+    0% {
+        background-position: 0 0;
+    }
+
+    100% {
+        background-position: 100% 0;
+    }
+}
+
+section.tech_cards_section:before {
+    content: "";
+    z-index: -1;
+    position: absolute;
+    height: 100%;
+    width: 100%;
+    left: 0;
+    top: 0;
+    background: linear-gradient(to right,
+            rgba(29, 53, 87, 0.8) 100%,
+            /* 60% opacity */
+            rgba(26, 44, 121, 0.1) 100%
+            /* 10% opacity */
+        );
+}
+
+/* =========================
+   CONTAINER
+========================= */
+.container {
+    width: 100%;
+    padding: 0 15px;
+    margin: 0 auto;
+}
+
+/* =========================
+   HEADING
+========================= */
+.heading_wrapper {
+    text-align: center;
+    color: #ffffff;
+    margin-bottom: 48px;
+}
+
+.heading_wrapper .heading {
+    font-size: 30px;
+    font-weight: 700;
+    letter-spacing: 0;
+    margin-bottom: 25px;
+}
+
+
+/* =========================
+   CARDS WRAPPER
+========================= */
+.cards_wrapper_main {
+    display: flex;
+    -ms-flex-wrap: wrap;
+    flex-wrap: wrap;
+    margin-right: 0;
+    margin-left: 0;
+    gap: 30px;
+}
+
+.cards_wrapper {
+    position: relative;
+    flex: 1 1 auto;
+}
+
+.cards_wrapper .card {
+    position: relative;
+    display: flex;
+    flex-direction: column;
+    flex-wrap: wrap;
+    min-width: 0;
+    word-wrap: break-word;
+    border-radius: 4px;
+    border: none;
+    width: 100%;
+    height: 247.74px;
+    box-shadow: none;
+    overflow: hidden;
+    background: 0 0;
+    transition: 1s;
+    cursor: pointer;
+}
+
+.cards_wrapper .card .card_body {
+    text-align: center;
+    padding: 10px;
+    font-size: 30px;
+    width: 100%;
+    background: linear-gradient(to right, #00a8ffbf 30%, #00a8ffbf 100%);
+    border: 1px solid #00a8ff;
+    display: grid;
+    height: 100%;
+    position: relative;
+    overflow: hidden;
+
+    -webkit-transition: .5s;
+    -moz-transition: .5s;
+    -o-transition: .5s;
+    transition: .5s;
+}
+
+.cards_wrapper .card:hover .card_body {
+    background: 0 0;
+    border: 1px solid #fcb411;
+    transition: 1s;
+}
+
+.cards_wrapper .card .card_body h3 {
+    font-size: 16px;
+    line-height: normal;
+    font-weight: 500;
+    color: #fff;
+    transition: 0.5s ease;
+}
+
+.cards_wrapper .card:hover .card_body h3 {
+    color: #fcb411;
+}
+
+/* ICON */
+.cards_wrapper .card .card_body .icon_wrapper {
+    margin-bottom: 15px;
+    margin-top: 10px;
+    font-size: 40px;
+    color: #fff;
+}
+
+.cards_wrapper .card:hover .card_body .icon_wrapper {
+    color: #fcb411;
+}
+
+/* ICON + HEADING Centered(absolute, so no space is reserved) */
+.cards_wrapper .card .card_body .card_heading_wrapper {
+    position: absolute;
+    left: 50%;
+    top: 50%;
+    transform: translate(-50%, -50%);
+    transition: 0.5s ease;
+    text-align: center;
+    width: 100%;
+}
+
+/* hide paragraph initially */
+.cards_wrapper .card .card_body p {
+    position: absolute;
+    left: 50%;
+    top: 50%;
+    transform: translate(-50%, 50px);
+    /* start hidden slightly below */
+    opacity: 0;
+    transition: 0.5s ease;
+    color: #fff;
+    font-size: 25px;
+    line-height: 1.5;
+    text-align: center;
+    width: 90%;
+}
+
+/* HOVER EFFECTS */
+/* Animate icon + h3 together */
+/* Hide heading on hover */
+.cards_wrapper .card:hover .card_body .card_heading_wrapper {
+    transform: translate(-50%, -120%);
+    /* move it far up */
+    opacity: 0;
+}
+
+/* Show paragraph */
+.cards_wrapper .card:hover .card_body p {
+    opacity: 1;
+    transform: translate(-50%, -50%);
+    transition-delay: 0.2s;
+    /* slight delay for shutter effect */
+    color: #fcb411;
+}
+
+/* BORDER ANIMATION */
+.border_Animation:before,
+.border_Animation:after {
+    position: absolute;
+    content: "";
+    width: 0;
+    height: 0;
+    background-color: #fcb411;
+    transition: 0.3s;
+}
+
+.border_Animation:before {
+    left: 0;
+    top: 0;
+}
+
+.border_Animation:after {
+    right: 0;
+    bottom: 0;
+}
+
+.border_Animation:hover:after,
+.border_Animation:hover:before {
+    width: 50%;
+    height: 7px;
+    transition: 0.6s;
+}
+
+.border_Animation:hover:before {
+    border-bottom-right-radius: 50px;
+    border-top-left-radius: 50px;
+}
+
+.border_Animation:hover:after {
+    border-bottom-right-radius: 50px;
+    border-top-left-radius: 50px;
+}
+
+/* =========================
+   RESPONSIVE
+========================= */
+@media only screen and (min-width: 992px) {
+    .container {
+        max-width: 92%;
+    }
+
+    .cards_wrapper {
+        flex: 0 0 calc(25% - 30px);
+        /* 4 per row with gap compensation */
+        max-width: calc(25% - 30px);
+    }
+}
+
+@media only screen and (max-width: 1399.98px) {
+    .cards_wrapper .card .card_body p {
+        font-size: 20px;
+    }
+}
+
+@media (max-width: 991px) {
+    .cards_wrapper {
+        flex: 0 0 50%;
+        max-width: 47%;
+    }
+}
+
+@media (max-width: 575px) {
+    .cards_wrapper {
+        flex: 0 0 100%;
+        max-width: 100%;
+    }
+}
